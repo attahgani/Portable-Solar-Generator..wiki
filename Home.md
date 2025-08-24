@@ -21,7 +21,6 @@ This project is focused on creating **compact, plug-and-play solar power solutio
 - [Development Roadmap](./Development-Roadmap)  
 - [Business & Impact](./Business-&-Impact)  
 - [Contributors & Contact](./Contributors-&-Contact) 
-- https://github.com/attahgani/Portable-Solar-Generator./wiki/System-Architecture
 -[System Architecture](url) 
 
 # Technical Details
