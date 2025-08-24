@@ -19,9 +19,9 @@ This project is focused on creating **compact, plug-and-play solar power solutio
 - [Technical Details](./Technical-Details)  
 - [Setup & Usage](./Setup-&-Usage)  
 - [Development Roadmap](./Development-Roadmap)  
-- [Business & Impact](./Business-&-Impact)  
+- [Business & Impact](./Business-&-Impact) 
+- [System Architecture](url)   
 - [Contributors & Contact](./Contributors-&-Contact) 
--[System Architecture]
 
 
 # Technical Details
