@@ -20,7 +20,9 @@ This project is focused on creating **compact, plug-and-play solar power solutio
 - [Setup & Usage](./Setup-&-Usage)  
 - [Development Roadmap](./Development-Roadmap)  
 - [Business & Impact](./Business-&-Impact)  
-- [Contributors & Contact](./Contributors-&-Contact)  
+- [Contributors & Contact](./Contributors-&-Contact) 
+- https://github.com/attahgani/Portable-Solar-Generator./wiki/System-Architecture
+-[System Architecture](url) 
 
 # Technical Details
 The **Portable Solar Generator** is an all-in-one system designed for ease of use and reliability.  
