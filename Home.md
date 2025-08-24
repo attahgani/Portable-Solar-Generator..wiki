@@ -21,7 +21,8 @@ This project is focused on creating **compact, plug-and-play solar power solutio
 - [Development Roadmap](./Development-Roadmap)  
 - [Business & Impact](./Business-&-Impact)  
 - [Contributors & Contact](./Contributors-&-Contact) 
--[System Architecture](url) 
+-[System Architecture]
+
 
 # Technical Details
 The **Portable Solar Generator** is an all-in-one system designed for ease of use and reliability.  
