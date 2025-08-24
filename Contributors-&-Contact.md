@@ -12,5 +12,5 @@ CEO, Attahgani Engineering Limited
 
 ## Contact
 📧 Email: [dantaniuseni@gmail.com]  
-🌍 Website: [attahganiengineering.com](url)
+🌍 Website: [dantaniuseni@gmail.com] [attahganiengineering.com]
 🔗 LinkedIn: [www.linkedin.com/in/dantaniuseni]  
